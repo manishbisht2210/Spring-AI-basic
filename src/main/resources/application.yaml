@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: basic.ai
+  ai:
+    google:
+      genai:
+        api-key: ${AI_API_KEY}
